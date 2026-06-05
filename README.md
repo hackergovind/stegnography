@@ -8,7 +8,7 @@
 <div class="container">
   <h1>🕵️‍♂️ Steganography Tool</h1>
   <p>A comprehensive steganography application that hides encrypted messages in images using LSB embedding, AES-256 encryption, and CRC32 data integrity checks.</p>
-
+ 
   <h2>🚀 Features</h2>
   <ul>
     <li>2-bit LSB embedding in images</li>
